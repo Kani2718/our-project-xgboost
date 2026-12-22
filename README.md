@@ -29,8 +29,6 @@ Processed firing data are then stored as Excel:
 | `Isp` | Target | Specific impulse |
 | `Thrust` | Target | Thrust (from force as applicable) |
 | `Cf` | Target | Thrust Co-efficient (from force as applicable) |
-| `cstar` | Target | Characteristic velocity |
-| `specific density` | Target | Specific Density |
 
 
 ---
