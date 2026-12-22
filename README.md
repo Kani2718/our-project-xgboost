@@ -23,7 +23,7 @@ Processed firing data are then stored as Excel:
 |--------|------|--------|
 | `X_Value` | Input | Time (s) from DAQ |
 | `Force` | Input | Load-cell force |
-| `Pressure` / `Pressure_0` | Input / target* | Chamber-related pressure channels |
+| `Pressure` | Target | Chamber pressure channels |
 | `Gox` | Input | Oxidizer mass flux (kg/m²·s), burn-average |
 | `rdot_mm_s` | Target | Average regression rate (mm/s) |
 | `Isp` | Target | Specific impulse |
